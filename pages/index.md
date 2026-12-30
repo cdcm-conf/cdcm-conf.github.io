@@ -1,5 +1,5 @@
 ---
-title: Permanent Collection
+title: "cdcm conf"
 show: [Speakers, Schedule, Sponsors]
 ---
 
